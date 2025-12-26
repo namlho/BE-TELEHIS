@@ -248,23 +248,28 @@ async function processIotEnvData(data) {
                 leak_current_ma,
                 temperature_c,
                 humidity_percent,
-                leak_status,
                 over_temperature,
                 over_humidity,
+                soft_warning,
+                strong_warning,
+                shutdown_warning,
                 timestamp
             ) VALUES (
                 ${data.leak_current_ma || 0}::real,
                 ${data.temperature_c || 0}::real,
                 ${data.humidity_percent || 0}::real,
-                ${data.leak_status || false},
                 ${data.over_temperature || false},
                 ${data.over_humidity || false},
+                ${data.soft_warning || false},
+                ${data.strong_warning || false},
+                ${data.shutdown_warning || false},
                 CURRENT_TIMESTAMP
             )
         `;
         console.log('IoT Environment data saved successfully');
     } catch (error) {
         console.error('Error saving IoT Environment data:', error);
+        console.error('Error details:', error.message);
     }
 }
 

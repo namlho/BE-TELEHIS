@@ -32,3 +32,20 @@ Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInter
 2025-07-14 09:04:24 - Started 5496
 2025-07-14 11:43:23 - Starting C:\Program Files\nodejs\node.exe  C:\Users\Administrator\AppData\Roaming\npm\node_modules\node-windows\lib\wrapper.js --file E:\BE-IOT\BE-DX\index.js --scriptoptions= --log "IOT-BE-DX wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
 2025-07-14 11:43:23 - Started 4968
+2025-07-24 11:59:15 - Starting C:\Program Files\nodejs\node.exe  C:\Users\Administrator\AppData\Roaming\npm\node_modules\node-windows\lib\wrapper.js --file E:\BE-IOT\BE-DX\index.js --scriptoptions= --log "IOT-BE-DX wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-07-24 11:59:15 - Started 4632
+2025-07-24 12:23:56 - Stopping iotbedx.exe
+2025-07-24 12:23:56 - ProcessKill 4632
+2025-07-24 12:23:56 - Shutdown exception
+Message:A system shutdown is in progress. (Exception from HRESULT: 0x8007045B)
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2025-07-24 12:25:02 - Starting C:\Program Files\nodejs\node.exe  C:\Users\Administrator\AppData\Roaming\npm\node_modules\node-windows\lib\wrapper.js --file E:\BE-IOT\BE-DX\index.js --scriptoptions= --log "IOT-BE-DX wrapper" --grow 0.25 --wait 1 --maxrestarts 3 --abortonerror n --stopparentfirst undefined
+2025-07-24 12:25:02 - Started 5552

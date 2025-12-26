@@ -1,6 +1,6 @@
 module.exports = {
   apps: [{
-    name: "be-dx",
+    name: "be-tele",
     script: "./index.js",
     instances: "max",
     exec_mode: "cluster",

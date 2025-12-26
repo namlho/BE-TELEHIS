@@ -7,81 +7,47 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
-model auo_display {
-  id                      Int                      @id @default(autoincrement())
-  voltage                 Float?                   @db.Real
-  current                 Float?                   @db.Real
-  power_operating         Float?                   @db.Real
-  frequency               Float?                   @db.Real
-  power_factor            Float?                   @db.Real
-  operating_time          Unsupported("interval")?
-  over_voltage_operating  Boolean?                 @default(false)
-  over_current_operating  Boolean?                 @default(false)
-  over_power_operating    Boolean?                 @default(false)
-  status_operating        Boolean?                 @default(false)
-  under_voltage_operating Boolean?                 @default(false)
-  power_socket_status     Boolean?                 @default(false)
-  timestamp               DateTime?                @default(now()) @db.Timestamp(6)
+model image_storage {
+  id           Int       @id @default(autoincrement())
+  id_patient   String    @db.VarChar(50)
+  filename     String    @db.VarChar(255)
+  file_data    Bytes
+  image_type   String?   @db.VarChar(50)
+  description  String?
+  taken_at     DateTime? @db.Timestamp(6)
+  uploaded_at  DateTime? @default(now()) @db.Timestamp(6)
+  disease_code String?   @db.VarChar(10)
+  diseases     diseases? @relation(fields: [disease_code], references: [code], onDelete: NoAction, onUpdate: NoAction, map: "fk_image_disease")
+  patients     patients  @relation(fields: [id_patient], references: [id_patient], onDelete: Cascade, onUpdate: NoAction)
+
+  @@index([disease_code], map: "idx_image_disease")
+  @@index([id_patient], map: "idx_image_patient")
+  @@index([uploaded_at], map: "idx_image_uploaded")
 }
 
-model camera_control_unit {
-  id                      Int                      @id @default(autoincrement())
-  voltage                 Float?                   @db.Real
-  current                 Float?                   @db.Real
-  power_operating         Float?                   @db.Real
-  frequency               Float?                   @db.Real
-  power_factor            Float?                   @db.Real
-  operating_time          Unsupported("interval")?
-  over_voltage_operating  Boolean?                 @default(false)
-  over_current_operating  Boolean?                 @default(false)
-  over_power_operating    Boolean?                 @default(false)
-  status_operating        Boolean?                 @default(false)
-  under_voltage_operating Boolean?                 @default(false)
-  power_socket_status     Boolean?                 @default(false)
-  timestamp               DateTime?                @default(now()) @db.Timestamp(6)
+model patients {
+  id_patient           String          @id @db.VarChar(50)
+  full_name            String          @db.VarChar(100)
+  dob                  DateTime?       @db.Date
+  gender               String?         @db.VarChar(10)
+  phone_number         String?         @db.VarChar(15)
+  address              String?
+  created_at           DateTime?       @default(now()) @db.Timestamp(6)
+  primary_disease_code String?         @db.VarChar(10)
+  image_storage        image_storage[]
+  diseases             diseases?       @relation(fields: [primary_disease_code], references: [code], onDelete: NoAction, onUpdate: NoAction, map: "fk_patients_primary_disease")
+
+  @@index([primary_disease_code], map: "idx_patients_primary_disease")
 }
 
-model electronic_endoflator {
-  id                      Int                      @id @default(autoincrement())
-  voltage                 Float?                   @db.Real
-  current                 Float?                   @db.Real
-  power_operating         Float?                   @db.Real
-  frequency               Float?                   @db.Real
-  power_factor            Float?                   @db.Real
-  operating_time          Unsupported("interval")?
-  over_voltage_operating  Boolean?                 @default(false)
-  over_current_operating  Boolean?                 @default(false)
-  over_power_operating    Boolean?                 @default(false)
-  status_operating        Boolean?                 @default(false)
-  under_voltage_operating Boolean?                 @default(false)
-  power_socket_status     Boolean?                 @default(false)
-  timestamp               DateTime?                @default(now()) @db.Timestamp(6)
-}
-
-model iot_environment_status {
-  id               Int       @id @default(autoincrement())
-  leak_current_ma  Float?    @db.Real
-  temperature_c    Float?    @db.Real
-  humidity_percent Float?    @db.Real
-  leak_status      Boolean?  @default(false)
-  over_temperature Boolean?  @default(false)
-  over_humidity    Boolean?  @default(false)
-  timestamp        DateTime? @default(now()) @db.Timestamp(6)
-}
-
-model led_nova_100 {
-  id                      Int                      @id @default(autoincrement())
-  voltage                 Float?                   @db.Real
-  current                 Float?                   @db.Real
-  power_operating         Float?                   @db.Real
-  frequency               Float?                   @db.Real
-  power_factor            Float?                   @db.Real
-  operating_time          Unsupported("interval")?
-  over_voltage_operating  Boolean?                 @default(false)
-  over_current_operating  Boolean?                 @default(false)
-  over_power_operating    Boolean?                 @default(false)
-  status_operating        Boolean?                 @default(false)
-  under_voltage_operating Boolean?                 @default(false)
-  power_socket_status     Boolean?                 @default(false)
-  timestamp               DateTime?                @default(now()) @db.Timestamp(6)
+model diseases {
+  code          String          @id @unique(map: "diseases_code_uidx") @db.VarChar(10)
+  name          String          @db.VarChar(255)
+  category      String?         @db.VarChar(255)
+  name_vi       String?         @db.VarChar(255)
+  name_en       String?         @db.VarChar(255)
+  sort_order    Int?
+  is_active     Boolean?        @default(true)
+  image_storage image_storage[]
+  patients      patients[]
 }

@@ -30330,3 +30330,212 @@ Emitted 'error' event on Server instance at:
 }
 
 Node.js v18.20.7
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+Error saving Camera Control Unit data: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Server has closed the connection.
+    at Wn.handleRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:7534)
+    at Wn.handleAndLogRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6858)
+    at Wn.request (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6565)
+    at async l (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:130:10067)
+    at async processCameraControlData (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:126:9)
+    at async MqttClient.<anonymous> (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:64:17) {
+  code: 'P1017',
+  meta: null,
+  clientVersion: '6.5.0'
+}
+Error saving AUO Display data: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `192.168.0.252:5432`
+
+Please make sure your database server is running at `192.168.0.252:5432`.
+    at Wn.handleRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:7534)
+    at Wn.handleAndLogRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6858)
+    at Wn.request (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6565)
+    at async l (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:130:10067)
+    at async processAuoDisplayData (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:86:9)
+    at async MqttClient.<anonymous> (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:61:17) {
+  code: 'P1001',
+  meta: { database_host: '192.168.0.252', database_port: 5432 },
+  clientVersion: '6.5.0'
+}
+Error saving Camera Control Unit data: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `192.168.0.252:5432`
+
+Please make sure your database server is running at `192.168.0.252:5432`.
+    at Wn.handleRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:7534)
+    at Wn.handleAndLogRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6858)
+    at Wn.request (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6565)
+    at async l (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:130:10067)
+    at async processCameraControlData (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:126:9)
+    at async MqttClient.<anonymous> (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:64:17) {
+  code: 'P1001',
+  meta: { database_host: '192.168.0.252', database_port: 5432 },
+  clientVersion: '6.5.0'
+}
+Error saving AUO Display data: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `192.168.0.252:5432`
+
+Please make sure your database server is running at `192.168.0.252:5432`.
+    at Wn.handleRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:7534)
+    at Wn.handleAndLogRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6858)
+    at Wn.request (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6565)
+    at async l (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:130:10067)
+    at async processAuoDisplayData (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:86:9)
+    at async MqttClient.<anonymous> (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:61:17) {
+  code: 'P1001',
+  meta: { database_host: '192.168.0.252', database_port: 5432 },
+  clientVersion: '6.5.0'
+}
+Error saving Camera Control Unit data: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `192.168.0.252:5432`
+
+Please make sure your database server is running at `192.168.0.252:5432`.
+    at Wn.handleRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:7534)
+    at Wn.handleAndLogRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6858)
+    at Wn.request (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6565)
+    at async l (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:130:10067)
+    at async processCameraControlData (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:126:9)
+    at async MqttClient.<anonymous> (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:64:17) {
+  code: 'P1001',
+  meta: { database_host: '192.168.0.252', database_port: 5432 },
+  clientVersion: '6.5.0'
+}
+Error saving AUO Display data: PrismaClientKnownRequestError: 
+Invalid `prisma.$queryRaw()` invocation:
+
+
+Can't reach database server at `192.168.0.252:5432`
+
+Please make sure your database server is running at `192.168.0.252:5432`.
+    at Wn.handleRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:7534)
+    at Wn.handleAndLogRequestError (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6858)
+    at Wn.request (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:121:6565)
+    at async l (E:\BE-IOT\BE-DX\node_modules\@prisma\client\runtime\library.js:130:10067)
+    at async processAuoDisplayData (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:86:9)
+    at async MqttClient.<anonymous> (file:///E:/BE-IOT/BE-DX/Database/mqtt.database.js:61:17) {
+  code: 'P1001',
+  meta: { database_host: '192.168.0.252', database_port: 5432 },
+  clientVersion: '6.5.0'
+}
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+MQTT client error: Error: connack timeout
+    at Timeout._onTimeout (E:\BE-IOT\BE-DX\node_modules\mqtt\build\lib\client.js:327:32)
+    at listOnTimeout (node:internal/timers:569:17)
+    at process.processTimers (node:internal/timers:512:7)
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+MQTT client error: Error: connack timeout
+    at Timeout._onTimeout (E:\BE-IOT\BE-DX\node_modules\mqtt\build\lib\client.js:327:32)
+    at listOnTimeout (node:internal/timers:569:17)
+    at process.processTimers (node:internal/timers:512:7)
+MQTT client error: Error: connack timeout
+    at Timeout._onTimeout (E:\BE-IOT\BE-DX\node_modules\mqtt\build\lib\client.js:327:32)
+    at listOnTimeout (node:internal/timers:569:17)
+    at process.processTimers (node:internal/timers:512:7)
+MQTT client error: Error: connack timeout
+    at Timeout._onTimeout (E:\BE-IOT\BE-DX\node_modules\mqtt\build\lib\client.js:327:32)
+    at listOnTimeout (node:internal/timers:569:17)
+    at process.processTimers (node:internal/timers:512:7)
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+node:events:495
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EACCES: permission denied 0.0.0.0:3030
+    at Server.setupListenHandle [as _listen2] (node:net:1800:21)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (E:\BE-IOT\BE-DX\node_modules\express\lib\application.js:635:24)
+    at file:///E:/BE-IOT/BE-DX/index.js:53:9
+    at ModuleJob.run (node:internal/modules/esm/module_job:195:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:337:24)
+    at async loadESM (node:internal/process/esm_loader:34:7)
+    at async handleMainPromise (node:internal/modules/run_main:106:12)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1844:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'EACCES',
+  errno: -4092,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 3030
+}
+
+Node.js v18.20.7
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+node:events:495
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EACCES: permission denied 0.0.0.0:3030
+    at Server.setupListenHandle [as _listen2] (node:net:1800:21)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (E:\BE-IOT\BE-DX\node_modules\express\lib\application.js:635:24)
+    at file:///E:/BE-IOT/BE-DX/index.js:53:9
+    at ModuleJob.run (node:internal/modules/esm/module_job:195:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:337:24)
+    at async loadESM (node:internal/process/esm_loader:34:7)
+    at async handleMainPromise (node:internal/modules/run_main:106:12)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1844:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'EACCES',
+  errno: -4092,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 3030
+}
+
+Node.js v18.20.7
+⚠️ SSL Certificates Not Found! Running in HTTP mode.
+node:events:495
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EACCES: permission denied 0.0.0.0:3030
+    at Server.setupListenHandle [as _listen2] (node:net:1800:21)
+    at listenInCluster (node:net:1865:12)
+    at Server.listen (node:net:1953:7)
+    at Function.listen (E:\BE-IOT\BE-DX\node_modules\express\lib\application.js:635:24)
+    at file:///E:/BE-IOT/BE-DX/index.js:53:9
+    at ModuleJob.run (node:internal/modules/esm/module_job:195:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:337:24)
+    at async loadESM (node:internal/process/esm_loader:34:7)
+    at async handleMainPromise (node:internal/modules/run_main:106:12)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1844:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'EACCES',
+  errno: -4092,
+  syscall: 'listen',
+  address: '0.0.0.0',
+  port: 3030
+}
+
+Node.js v18.20.7
